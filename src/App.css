@@ -1,0 +1,219 @@
+/* Theme tokens */
+:root {
+  --bg: #f2f6fb;
+  --surface: #ffffff;
+  --surface-2: #f6f9fd;
+  --text: #0f172a;
+  --muted: #5b6b84;
+  --border: rgba(15, 23, 42, 0.12);
+  --accent: #0ea5e9;
+  --accent-2: #22d3ee;
+  --link: #0284c7;
+  --nav-bg: #e7f1fb;
+  --nav-border: rgba(14, 165, 233, 0.35);
+  --header-bg: #e7f1fb;
+  --header-border: rgba(14, 165, 233, 0.35);
+  --sidebar-bg: #eaf3fc;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg);
+  color: var(--text);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+a {
+  color: var(--link);
+}
+
+.text-muted {
+  color: var(--muted) !important;
+}
+
+.card {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.form-control,
+.form-select {
+  background-color: var(--surface-2);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.form-control::placeholder {
+  color: var(--muted);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--surface-2);
+  color: var(--text);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(34, 211, 238, 0.25);
+}
+
+.btn {
+  border-color: var(--border);
+}
+
+.btn-outline-primary {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-outline-primary:hover {
+  background: rgba(34, 211, 238, 0.12);
+  color: var(--accent);
+}
+
+.btn-warning {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #051018;
+}
+
+.btn-outline-warning {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-outline-warning:hover {
+  background: rgba(34, 211, 238, 0.12);
+}
+
+.sb {
+  width: 280px;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  overflow: auto;
+  padding-top: 16px;
+  z-index: 1075;
+}
+
+.sb-avatar {
+  width: 86px;
+  height: 86px;
+  border: 4px solid rgba(255,255,255,0.12);
+  object-fit: cover;
+}
+
+.sb-accent { color: var(--accent); }
+.sb-muted { color: var(--muted); }
+.sb-divider { border-color: var(--border) !important; }
+
+.sb-link {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.sb-link:hover {
+  background: rgba(34, 211, 238, 0.08);
+  color: var(--accent);
+}
+
+.sb-link.active {
+  background: rgba(34, 211, 238, 0.16);
+  outline: 1px solid rgba(34, 211, 238, 0.28);
+}
+
+.sb-ico { width: 18px; display: inline-flex; justify-content: center; }
+
+.sb-logout {
+  border-width: 2px;
+  font-weight: 700;
+}
+
+.issue-card {
+  background: var(--surface);
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+  padding: 18px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+  border: 1px solid var(--border);
+}
+
+.issue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.issue-id { font-weight: 600; }
+
+.issue-date {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.issue-title {
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: var(--text);
+  margin: 6px 0 2px 0;
+}
+
+.issue-description {
+  font-size: 0.97rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.issue-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.issue-assignee {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.assignee-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.issue-priority {
+  font-size: 0.92rem;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 2px 12px;
+  color: #fff;
+}
+
+.priority-low { background: #16a34a; }
+.priority-medium { background: #fbbf24; color: #1f2937; }
+.priority-high { background: #ef4444; }
